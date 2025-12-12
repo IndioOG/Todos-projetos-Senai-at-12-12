@@ -1,0 +1,239 @@
+/* @import é o primeiro elemento que utilizamos no css no head, antes do body */
+/* RESET */
+
+* {
+    box-sizing: border-box;
+    /* restringir as caixas (borda) com seus tamanhos setados originais, no caso evita extrapolar as medidas */
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Estilos Gerais */
+/* Definimos a fonte padrao e a cor de fundo */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffcc5c;
+    color: #222;
+    line-height: 1.6;
+    /* espaço entre linhas */
+}
+
+body>header {
+    background-color: #a9a9a9;
+    color: #ffcc5c;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    border: 5px;
+    border-radius: 8px;
+    margin: 0px 0px 15px 0px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+    max-width: 1200px;
+    margin: 10px auto;
+}
+
+body>header h1 {
+    letter-spacing: 1px;
+    max-width: 1100;
+    margin: 10 auto;
+}
+
+/* navegação (nav) */
+
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e67e22;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    text-decoration: dashed;
+    color: #ffcc5c;
+    border: 4px solid #2c3e50;
+    border-radius: 5px;
+}
+
+/* conteudo principal (main = menu) */
+
+main {
+    padding: 28px;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: #a9a9a9;
+    border: 5px;
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+article {
+    flex: 1;
+    min-width: 300px;
+    background: #f0f8ff;
+    padding: 20px;
+    margin: 0px 15px;
+    border: 5px;
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+article section {
+    margin: 14px 0;
+}
+
+article h2,
+article h3 {
+    color: #ffcc5c;
+    margin: 14px 0
+}
+
+article ul,
+article ol {
+    margin-left: 20px;
+    border-left: 4px solid #e67e22;
+    padding-left: 15px;
+}
+
+figure {
+    margin: 16px;
+    text-align: center;
+    border: 1px;
+    border-radius: 8px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    color: #2c3e50;
+    background-color: #f0f8ff;
+    font-weight: bold;
+}
+
+figure img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: 0 80%;
+    border: 1px;
+    border-radius: 8px;
+}
+
+aside {
+    flex: 1;
+    min-width: 250px;
+    background-color: #f0f8ff;
+    border: 5px;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 0px 15px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    height: fit-content;
+}
+
+aside h2 {
+    color: #ffcc5c;
+    margin-bottom: 16px;
+}
+
+details {
+    margin-bottom: 16px;
+    cursor: pointer;
+    background-color: #a9a9a9;
+    color: #ffcc5c;
+    font-weight: bold;
+    border-radius: 3px;
+    padding: 12px;
+    border-left: 4px solid #e67e22;
+}
+
+details [open] summary {
+    margin-bottom: 10px;
+}
+
+summary {
+    font-weight: bold;
+    color: #f0f8ff;
+    margin-bottom: 10px;
+}
+
+details p {
+    font-weight: bold;
+    color: #2c3e50;
+    background-color: #f0f8ff;
+    border: 1px solid #ffcc5c;
+    border-radius: 8px;
+    padding: 0px 5px;
+}
+
+mark {
+    background-color: #ffcc5c;
+}
+
+footer {
+    background-color: #a9a9a9;
+    color: #f0f8ff;
+    text-align: center;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 25px auto;
+    border: 5px;
+    border-radius: 8px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+
+footer a {
+    color: #e67e22;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Inicio fotos.html */
+
+
+#main-fotos header {
+    margin-bottom: 15px;
+}
+
+#main-fotos section {
+    background-color: #f0f8ff;
+    border-radius: 8px;
+    margin: 10px;
+}
+
+#main-fotos section {
+    padding: 25px;
+}
+
+section h3,
+h2 {
+    text-align: center;
+    color: #ffcc5c;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 25px 0;
+    gap: 15px;
+}
+
+.gallery>img {
+    border-radius: 5px;
+}
+
+#main-fotos a {
+    color: #e67e22;
+    font-weight: bold;
+}

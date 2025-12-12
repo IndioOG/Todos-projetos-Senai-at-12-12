@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <p>
+        <label for="">numero 1:</label>
+        <input type="number" name="number1" id="number1-input">
+    </p>
+
+    <p>
+        <label for="">numero 2:</label>
+        <input type="number" name="number2" id="number2-input">
+    </p>
+
+    <button onclick="somar()">+</button>
+    <button onclick="subtracao()">-</button>
+    <button onclick="multiplicacao()">*</button>
+    <button onclick="divisao()">/</button>
+
+</body>
+
+<script>
+
+    const number1 = document.getElementById('number1-input');
+    const number2 = document.getElementById('number2-input');
+
+    function somar() {
+
+        const soma = Number(number1.value) + Number(number2.value);
+        alert(soma);
+
+    }
+
+    function subtracao(event) {
+        const sub = Number(number1.value) - Number(number2.value);
+
+        alert(sub);
+    }
+
+    function multiplicacao(event) {
+
+        const mult = Number(number1.value) * Number(number2.value);
+        alert(mult)
+    }
+
+    function divisao(event) {
+
+        const div = Number(number1.value) / Number(number2.value);
+        if (number2 == 0) {
+            alert('0 nao pode em divisao');
+        }
+        else {
+            alert(div);
+        }
+
+    }
+</script>
+
+</html>

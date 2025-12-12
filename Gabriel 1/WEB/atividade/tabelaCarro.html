@@ -1,0 +1,72 @@
+<!-- 
+A concessionária XYZ multimarcas necessita organizar seus veiculos em uma pagina web. Para melhorar a visualização dos seus clientes, essa pagina deve conter os seguintes itens, organizados em tabelas:
+1. Titulo da tabela (nome da empresa)
+2. Fabricante.
+3. Modelo.
+4. cor.
+5. Ano.
+6. Placa
+7. Quilometragem (Km)
+8. Valor
+9. Rodapé da tabela (Sujeito a alteração sem aviso prévio) 
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concessionaria XYZ Multimarcas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <table border="2" >
+        <caption> 
+           <h2>XYZ Multimarcas</h2>
+        </caption>
+        <thead>
+            <tr>
+                <th>Fabricante</th>
+                <th>Modelo</th>
+                <th>Cor</th>
+                <th>Ano</th>
+                <th>Placa</th>
+                <th>Quilometragem (km)</th>
+                <th>Valor</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Volkswagen</td>
+                <td>Jetta 2.0 TSI</td>
+                <td>Branco</td>
+                <td>2018</td>
+                <td>abc-5678</td>
+                <td>53.678 Km</td>
+                <td>R$ 85.000</td>
+            </tr>
+            <tr>
+                <td>Honda</td> 
+                <td>Civic EXL 2.0</td> 
+                <td>Preto</td> 
+                <td>2017</td> 
+                <td>ABC- 9876</td> 
+                <td>72.000 Km</td> 
+                <td>R$ 101.990</td> 
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="7">
+                    Rodapé da tabela (Sujeito a alteração sem aviso prévio)
+                </th>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+
+</html>

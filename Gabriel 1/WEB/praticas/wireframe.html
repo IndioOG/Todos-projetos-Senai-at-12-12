@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wireframe</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            list-style: none;
+        }
+
+        body {
+            max-width: 1100px;
+            min-height: 100vh;
+            margin: auto;
+            padding: 0px 10px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-transform: uppercase;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            min-width: 360px;
+        }
+
+        header,
+        nav,
+        main,
+        aside,
+        footer {
+            border: 1px solid black;
+        }
+
+        header,
+        main,
+        aside,
+        footer {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        header {
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+            flex: 2;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex: 1;
+        }
+
+        @media screen and (max-width: 500px) {
+            nav {
+                flex-direction: column;
+                justify-content: center;
+                gap: 10px;
+            }
+
+            section {
+                flex-direction: column;
+            }
+        }
+
+        ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+
+        section {
+            display: flex;
+            gap: 10px;
+            flex: 10;
+        }
+
+        main {
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+            flex: 3;
+        }
+
+        aside {
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+            flex: 1;
+        }
+
+        footer {
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+            flex: 1;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>wireframe</h1>
+    <header>
+        <h2>header</h2>
+    </header>
+    <nav>
+        <h2>Navigation</h2>
+        <ul>
+            <li>item 1</li>
+            <li>item 2</li>
+            <li>item 3</li>
+            <li>item 4</li>
+            <li>item 5</li>
+        </ul>
+    </nav>
+
+
+    <section>
+        <main>
+            <h2>main</h2>
+        </main>
+        <aside>
+            <h2>aside</h2>
+        </aside>
+    </section>
+
+
+    <footer>
+        <h2>footer</h2>
+    </footer>
+
+</body>
+
+</html>

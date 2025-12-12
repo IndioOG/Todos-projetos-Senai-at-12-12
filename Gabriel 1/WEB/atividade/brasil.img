@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8" />
+	<title>Portal do Governo de Rondônia - Em Manutenção</title>	<link rel="icon" href="https://rondonia.ro.gov.br/wp-content/uploads/2024/11/logo-gov-ro-icone-site-150x150.png" sizes="32x32" />
+<link rel="icon" href="https://rondonia.ro.gov.br/wp-content/uploads/2024/11/logo-gov-ro-icone-site-370x370.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://rondonia.ro.gov.br/wp-content/uploads/2024/11/logo-gov-ro-icone-site-370x370.png" />
+<meta name="msapplication-TileImage" content="https://rondonia.ro.gov.br/wp-content/uploads/2024/11/logo-gov-ro-icone-site-370x370.png" />
+	<meta name="viewport" content="width=device-width, maximum-scale=1, initial-scale=1, minimum-scale=1">
+	<meta name="description" content="Portal Oficial do Governo do Estado de Rondônia"/>
+	<meta http-equiv="X-UA-Compatible" content="" />
+	<meta property="og:site_name" content="Governo do Estado de Rondônia - Portal Oficial do Governo do Estado de Rondônia"/>
+	<meta property="og:title" content="Portal do Governo de Rondônia - Em Manutenção"/>
+	<meta property="og:type" content="Maintenance"/>
+	<meta property="og:url" content="https://rondonia.ro.gov.br"/>
+	<meta property="og:description" content="Estamos em Manutenção
+O Portal do Governo de Rondônia está passando por uma manutenção para aprimorar nossos serviços e garantir uma melhor experiência a todos os cidadãos.
+O acesso será normalizado em breve. Agradecemos a sua compreensão.
+
+
+Aviso Importante
+Estamos trabalhando para concluir a manutenção o mais rápido possível.
+Volte em breve!
+
+
+
+SETIC - Superintendência Estadual de Tecnologia da Informação e Comunicação
+Governo do Estado de Rondônia
+2025"/>
+		<link rel="profile" href="http://gmpg.org/xfn/11" />
+	<link rel="pingback" href="https://rondonia.ro.gov.br/xmlrpc.php" />
+	<link rel='stylesheet' id='mtnc-style-css' href='https://rondonia.ro.gov.br/wp-content/plugins/maintenance/load/css/style.css?ver=1760216178' type='text/css' media='all' />
+<link rel='stylesheet' id='mtnc-fonts-css' href='https://rondonia.ro.gov.br/wp-content/plugins/maintenance/load/css/fonts.css?ver=1760216178' type='text/css' media='all' />
+<style type="text/css">body {background-color: #1a202c}.preloader {background-color: #1a202c}body {font-family: Open Sans; }.site-title, .preloader i, .login-form, .login-form a.lost-pass, .btn-open-login-form, .site-content, .user-content-wrapper, .user-content, footer, .maintenance a{color: #383838;} a.close-user-content, #mailchimp-box form input[type="submit"], .login-form input#submit.button  {border-color:#383838} input[type="submit"]:hover{background-color:#383838} input:-webkit-autofill, input:-webkit-autofill:focus{-webkit-text-fill-color:#383838} body &gt; .login-form-container{background-color:#111111}.btn-open-login-form{background-color:#111111}input:-webkit-autofill, input:-webkit-autofill:focus{-webkit-box-shadow:0 0 0 50px #111111 inset}input[type='submit']:hover{color:#111111} #custom-subscribe #submit-subscribe:before{background-color:#111111} /* --- ESTILO FINAL COM COMPATIBILIDADE PARA SAFARI iOS --- */
+
+/* 1. ESCONDE O CABEÇALHO INDESEJADO DO TEMA */
+header, .logo-box, .site-title {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* 2. Prepara a página (COM A CORREÇÃO PARA SAFARI) */
+html, body {
+    width: 100%;
+    height: 100svh; /* Usa a altura da tela visível (svh) para evitar scroll no Safari */
+    margin: 0; padding: 0;
+    background-color: #1A202C !important;
+    font-family: 'Roboto', sans-serif;
+    overflow: hidden !important;
+}
+
+/* 3. Container Principal */
+.maintenance-container {
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%; max-width: 650px;
+    text-align: center;
+}
+
+/* 4. LOGO */
+.header-logo {
+    display: block; margin: 0 auto 30px auto;
+    max-width: 250px; width: 100%; height: auto;
+    aspect-ratio: 1280 / 708;
+    background-image: url('https://rondonia.ro.gov.br/wp-content/uploads/2025/10/LOGO-DIGITAL-GOV-RO-01.png');
+    background-size: contain; background-repeat: no-repeat; background-position: center;
+}
+
+/* 5. Cartão Central */
+.maintenance-card {
+    background-color: #2D3748; border-radius: 8px;
+    padding: 40px 30px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* 6. Textos e Hierarquia */
+.main-heading { font-size: 32px; font-weight: 700; color: #FFFFFF; margin-bottom: 16px; }
+.description, .status { font-size: 18px; line-height: 1.6; color: #E2E8F0; margin-bottom: 24px; }
+.description strong, .status strong { font-weight: 700; color: #FFFFFF; }
+
+/* 7. Caixa de Aviso Importante */
+.alert-box {
+    background-color: rgba(0, 123, 255, 0.1); border-left: 4px solid #007BFF;
+    border-radius: 4px; padding: 16px; text-align: center !important; margin-top: 32px;
+}
+.alert-title { font-weight: 700; color: #60a5fa; margin-bottom: 4px; }
+.alert-message { color: #93c5fd; margin-top: 5px; }
+
+/* 8. Rodapé */
+.main-footer {
+    margin-top: 25px; font-size: 13px; color: #A0AEC0; line-height: 1.5;
+}
+.main-footer p {
+    margin: 0; padding: 2px 0;
+}
+.main-footer strong {
+    font-weight: 700 !important; color: #FFFFFF !important;
+}
+
+/* 9. ESTILOS PARA CELULARES */
+@media (max-width: 768px) {
+    .header-logo { max-width: 200px; margin-bottom: 20px; }
+    .maintenance-card { padding: 30px 20px; }
+    .main-heading { font-size: 26px; }
+    .description, .status { font-size: 15px; margin-bottom: 20px; }
+    .alert-box { margin-top: 20px; padding: 12px; }
+    .alert-title { font-size: 14px; }
+    .alert-message { font-size: 13px; }
+    .main-footer { margin-top: 20px; font-size: 11px; }
+}</style>    
+    <!--[if IE]><script type="text/javascript" src="https://rondonia.ro.gov.br/wp-content/plugins/maintenance/load/js/jquery.backstretch.min.js"></script><![endif]--><link rel="stylesheet" href="https://fonts.bunny.net/css?family=Open%20Sans:300,300italic,regular,italic,600,600italic,700,700italic,800,800italic:300"></head>
+
+<body class="maintenance ">
+
+<div class="main-container">
+	<div class="preloader"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABQAAAALEAQAAAAB/QaB2AAAAAnRSTlMAAHaTzTgAAACFSURBVHja7cEBDQAAAMKg909tDwcUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABvBr1TAAFN0lCgAAAAAElFTkSuQmCC" data-src="https://rondonia.ro.gov.br/wp-content/uploads/2025/10/LOGO-DIGITAL-GOV-RO-01.png" decoding="async" class="lazyload" width="1280" height="708" data-eio-rwidth="1280" data-eio-rheight="708"><noscript><img src="https://rondonia.ro.gov.br/wp-content/uploads/2025/10/LOGO-DIGITAL-GOV-RO-01.png" data-eio="l"></noscript></div>	<div id="wrapper">
+		<div class="center logotype">
+			<header>
+				<div class="logo-box istext" rel="home"><h1 class="site-title">Governo do Estado de Rondônia</h1></div>			</header>
+		</div>
+		<div id="content" class="site-content">
+			<div class="center">
+                <div class="description" style="font-weight:300;font-style:normal"><div class="maintenance-container">
+<div class="header-logo"></div>
+<div class="maintenance-card">
+<h1 class="main-heading">Estamos em Manutenção</h1>
+<p class="description">O <strong>Portal do Governo de Rondônia</strong> está passando por uma <strong>manutenção</strong> para aprimorar nossos serviços e garantir uma melhor experiência a todos os cidadãos.</p>
+<p class="status">O acesso será normalizado em breve. Agradecemos a sua compreensão.</p>
+<div class="alert-box">
+<p class="alert-title">Aviso Importante</p>
+<p class="alert-message">Estamos trabalhando para concluir a manutenção o mais rápido possível.</p>
+<p class="alert-message">Volte em breve!</p>
+</div>
+</div>
+<footer class="main-footer"><strong>SETIC</strong> - Superintendência Estadual de Tecnologia da Informação e Comunicação<strong><br />
+Governo do Estado de Rondônia<br />
+</strong><strong>2025</strong></footer>
+</div>
+</div>			</div>
+		</div>
+	</div> <!-- end wrapper -->
+	<footer>
+		<div class="center">
+					</div>
+	</footer>
+			</div>
+
+<!--[if lte IE 10]>
+<script type="text/javascript" src="https://rondonia.ro.gov.br/wp-includes/js/jquery/jquery.js?ver=1" id="jquery_ie-js"></script>
+<![endif]-->
+<!--[if !IE]><!--><script type="text/javascript" src="https://rondonia.ro.gov.br/wp-includes/js/jquery/jquery.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://rondonia.ro.gov.br/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<!--<![endif]--><script type="text/javascript" id="_frontend-js-extra">
+/* <![CDATA[ */
+var mtnc_front_options = {"body_bg":"","gallery_array":[],"blur_intensity":"5","font_link":["Open Sans:300,300italic,regular,italic,600,600italic,700,700italic,800,800italic:300"]};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://rondonia.ro.gov.br/wp-content/plugins/maintenance/load/js/jquery.frontend.js?ver=1760216178" id="_frontend-js"></script>
+
+</body>
+</html>
+
+<!-- Cached by WP-Optimize (gzip) - https://teamupdraft.com/wp-optimize/ - Last modified: 05 de November de 2025 11:12 (America/Porto_Velho UTC:-4) -->

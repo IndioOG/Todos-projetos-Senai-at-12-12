@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: 'SF Pro';
+    src: url('caminho/para/sf-pro-regular.ttf'); 
+    font-weight: 600;
+}
+
+body {
+    background-color: #1C1C1C;
+}
+
+header {
+    max-width: 350px;
+    margin: 50px auto 0px;
+    padding: 15px 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #1C1C1C;
+}
+
+input {
+    max-width: 350px;
+    padding: 35px 55px;
+    background-color: #1C1C1C;
+}
+.function {
+    max-width: 350px;
+    margin: 0 auto;
+    background-color: #1C1C1C;
+    padding: 15px;
+}
+
+.function button {
+    max-width: 350px;
+    padding: 6px 22px;
+    margin: 0px 5px;
+    background-color: #505050;
+    color: white;
+    border-radius: 8px;
+}
+
+.delete {
+    max-width: 350px;
+    margin: 0 ;
+    background-color: #1C1C1C;
+    padding: 0px 15px 0px 24px;
+}
+
+.delete button {
+    max-width: 350px;
+    padding: 6px 22px;
+    background-color: #D4D4D2;
+    color: #1C1C1C;
+    border-radius: 8px;
+}
+
+.operator {
+    max-width: 350px;
+    background-color: #1C1C1C;
+    padding: 0px 10px;
+}
+
+.operator button {
+     max-width: 350px;
+    padding: 6px 22px;
+    margin: 0px;
+    background-color: #FF9500;
+    color: #1C1C1C;
+    border-radius: 8px;
+
+}
+
+.display {
+    display: flex;
+    max-width: 400px;
+    margin: auto;
+    padding: 0px 20px;
+}

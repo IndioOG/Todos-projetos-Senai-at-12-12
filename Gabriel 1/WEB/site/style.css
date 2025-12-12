@@ -1,0 +1,140 @@
+ * {
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+     text-decoration: none;
+     list-style: none;
+ }
+
+ body {
+    background-color: #4d5061;
+     background-image: url(texture-cat-white.svg.jpg);
+     background-size: 40%;
+ }
+
+ main {
+    background-color: #e8c547;
+    margin: auto;
+    max-width: 960px;
+    padding: 30px;
+    border: 5px solid #4d5061;
+    border-radius: 8px;
+ }
+
+ article {
+    margin-bottom: 20px;
+ }
+
+article>header {
+    background-color: #cdd1c4;
+    border: 5px solid #4d5061;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+/* > significa filho direto */
+
+ body>header {
+    background-color: #cdd1c4;
+    border-radius: 8px;
+    border: 5px solid #4d5061;
+    margin: auto;
+    max-width: 960px;
+    text-align: center;
+    padding: 13px 0px;
+ }
+
+ section {
+    border: 5px solid #4d5061;
+    border-radius: 8px;
+    background-color: #cdd1c4;
+ }
+
+ h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+     background-color: #cdd1c4;
+     border: 5px solid #4d5061;
+     border-radius: 8px;
+ }
+
+ nav ul {
+    background-color: #4d5061;
+    border: 2px solid #cdd1c4;
+    border-radius: 8px;
+    padding: 10px;
+    max-width: 960px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+ }
+
+nav a {
+    color: #e8c547;
+    padding: 5px;
+}
+
+nav a:hover {
+    background-color: #4d5061;
+    color: #cdd1c4;
+    text-decoration: underline;
+}
+
+ figure {
+     background-color: #e8c547;
+     padding: 10px;
+     border: 5px solid #4d5061;
+     border-radius: 8px;
+     margin: 5px auto;
+ }
+
+ figcaption {
+     text-align: center;
+     color: #4d5061;
+     padding-top: 10px;
+ }
+
+ img {
+     width: 100%;
+ }	
+
+ a {
+    color: black;
+ }
+
+ aside {
+    border: 5px solid #4d5061;
+    border-radius: 8px;
+    background-color: #cdd1c4;
+ }
+
+ footer {
+    background-color: #4d5061;
+    color: #cdd1c4;
+    border: 5px solid #4d5061;
+    border-radius: 8px;
+    max-width: 960px;
+    margin: auto;
+    padding: 25px;
+    text-align: center;
+    margin-top: 10px;
+ }
+
+ footer p {
+    margin-bottom: 20px;
+ }
+
+ footer a {
+    color: #e8c547;
+    padding: 10px;
+ }
+
+ footer a:hover{
+    color: #cdd1c4;
+    text-decoration: underline;
+ }
